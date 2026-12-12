@@ -1,0 +1,164 @@
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: color-mix(in srgb, var(--sheet) 94%, transparent);
+  backdrop-filter: saturate(1.4) blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+
+.headerInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--header-h);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.brandIcon {
+  border-radius: 9px;
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 680;
+  font-stretch: 88%;
+  letter-spacing: -0.01em;
+}
+
+.navList {
+  display: flex;
+  gap: clamp(0.25rem, 2vw, 1.25rem);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navLink {
+  display: inline-block;
+  padding: 0.5rem 0.35rem;
+  color: var(--graphite);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: var(--ink);
+}
+
+.navLink[aria-current='page'] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--carbon);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.45em;
+}
+
+/* Footer */
+.footer {
+  margin-top: clamp(4rem, 10vw, 7rem);
+  padding-bottom: 2.5rem;
+  color: var(--graphite);
+  font-size: var(--step--1);
+  line-height: 1.6;
+}
+
+.perforation {
+  height: 10px;
+  margin-bottom: 2.75rem;
+  background-image: radial-gradient(circle at 5px 5px, var(--rule-strong) 2.5px, transparent 3px);
+  background-size: 14px 10px;
+  background-repeat: repeat-x;
+}
+
+.footerGrid {
+  display: grid;
+  gap: 2rem 3rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 48rem) {
+  .footerGrid {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.footerAbout p {
+  max-width: 38ch;
+  margin: 1rem 0 0;
+}
+
+.footerHeading {
+  font-family: var(--font-text);
+  font-size: var(--step--1);
+  font-weight: 600;
+  font-stretch: 100%;
+  letter-spacing: 0;
+  color: var(--ink);
+  margin: 0 0 0.6rem;
+}
+
+.footerList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.footerList a {
+  color: var(--ink);
+  text-decoration-color: var(--rule-strong);
+}
+
+.footerList a:hover {
+  color: var(--carbon);
+  text-decoration-color: var(--carbon);
+}
+
+.footerBase {
+  margin-top: 2.5rem;
+}
+
+.footerBase p {
+  margin: 0;
+}
+
+/* At 360 px the name and three links must share one line. */
+@media (max-width: 25rem) {
+  .brand {
+    gap: 0.45rem;
+  }
+
+  .brandIcon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .brandName {
+    font-size: 1.25rem;
+  }
+
+  .navList {
+    gap: 0;
+  }
+
+  .navLink {
+    padding-inline: 0.4rem;
+    font-size: 0.9375rem;
+  }
+}

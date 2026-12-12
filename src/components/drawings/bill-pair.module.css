@@ -1,0 +1,174 @@
+.figure {
+  margin: 0;
+  width: 100%;
+  max-width: 34rem;
+}
+
+/* Both sheets share one grid cell; the copy is pushed right and down from behind the original. */
+.stack {
+  display: grid;
+  padding: 0.5rem 0 1.5rem;
+}
+
+.paper {
+  grid-area: 1 / 1;
+  width: 68%;
+  /* The torn edge is a mask on the slip, so the shadow is drawn around the masked shape here. */
+  filter: drop-shadow(0 1px 0 rgba(26, 23, 38, 0.08)) drop-shadow(0 16px 22px rgba(40, 28, 110, 0.16));
+}
+
+.original {
+  z-index: 2;
+  justify-self: start;
+  transform: rotate(-1.6deg);
+}
+
+.copy {
+  z-index: 1;
+  justify-self: end;
+  margin-top: 2.75rem;
+  transform: rotate(2.2deg);
+}
+
+.slip {
+  --tooth: 7px;
+  container-type: inline-size;
+  background: var(--sheet);
+  padding: 1.25rem 1.1rem 1.9rem;
+  /* A torn thermal-paper edge at the bottom. */
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - var(--tooth)) no-repeat,
+    conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / calc(var(--tooth) * 2)
+      var(--tooth) repeat-x;
+}
+
+.copy .slip {
+  background: var(--copy);
+  color: var(--carbon);
+}
+
+/* Carbon ink is never quite crisp. */
+.copy .receipt {
+  text-shadow: 0 0 0.6px currentColor;
+}
+
+.receipt {
+  font-family: var(--font-print);
+  font-size: clamp(9px, 5cqi, 13.5px);
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.receipt p {
+  margin: 0;
+}
+
+.stamp {
+  display: inline-block;
+  margin-bottom: 0.9em !important;
+  padding: 0.1em 0.5em;
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+  font-size: 0.82em;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.store {
+  font-weight: 500;
+  font-size: 1.12em;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2em !important;
+}
+
+.row,
+.item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+.item span:first-child {
+  flex: 1;
+}
+
+.item span:nth-child(2) {
+  width: 2ch;
+  text-align: right;
+}
+
+.item span:last-child {
+  width: 7ch;
+  text-align: right;
+}
+
+.strong {
+  font-weight: 500;
+  font-size: 1.1em;
+  margin-block: 0.15em;
+}
+
+.cut {
+  border: 0;
+  border-top: 1px dashed currentColor;
+  opacity: 0.45;
+  margin: 0.55em 0;
+}
+
+/* Where the carbon left nothing: the line exists on the bill, never on Eatinsta's copy. */
+.blank {
+  flex: 1;
+  max-width: 11ch;
+  text-align: center;
+  border-bottom: 1px dotted currentColor;
+  font-family: var(--font-text);
+  font-style: italic;
+  font-size: 0.86em;
+  opacity: 0.75;
+}
+
+.caption {
+  max-width: 44ch;
+  margin-top: 0.5rem;
+  color: var(--graphite);
+  font-size: var(--step--1);
+  line-height: 1.55;
+}
+
+/*
+ * The one orchestrated moment on the site: once, on load, the copy slides out from behind the
+ * original, then its blanks show. Without motion, the final frame is all there is.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .copy {
+    animation: copy-out 1100ms cubic-bezier(0.16, 0.84, 0.24, 1) 450ms both;
+  }
+
+  .copy .blank {
+    animation: blank-in 500ms ease-out 1400ms both;
+  }
+}
+
+@keyframes copy-out {
+  from {
+    transform: translateX(-47%) translateY(-2.75rem) rotate(-1.6deg);
+  }
+  to {
+    transform: rotate(2.2deg);
+  }
+}
+
+@keyframes blank-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.75;
+  }
+}
+
+/* The copy shows only its right-hand strip from behind the original, so its stamp sits there. */
+.copy .stamp {
+  display: table;
+  margin-left: auto;
+}

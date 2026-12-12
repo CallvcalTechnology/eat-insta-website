@@ -1,0 +1,60 @@
+.lead {
+  margin: 1.25rem 0 0;
+  max-width: 46ch;
+  font-size: var(--step-1);
+  line-height: 1.5;
+}
+
+.action {
+  margin-top: 1.75rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3rem 4rem;
+}
+
+@media (min-width: 56rem) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .wide {
+    grid-column: 1 / -1;
+    max-width: 46rem;
+  }
+}
+
+.grid h2 {
+  font-size: var(--step-2);
+  margin-bottom: 1rem;
+}
+
+.grid p {
+  max-width: var(--measure);
+  margin: 0 0 1rem;
+}
+
+.facts {
+  margin: 0 0 1rem;
+  border-top: 2px solid var(--ink);
+}
+
+.facts div {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.facts dt {
+  color: var(--graphite);
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
