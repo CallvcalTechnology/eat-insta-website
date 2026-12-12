@@ -117,7 +117,7 @@ We may change these terms, for example when Eatinsta changes or the law does. We
 
 ## 17. Contact and grievances
 
-Write to us at {{contactEmail}}. Our grievance officer is {{grievanceName}}, {{grievanceRole}}, {{grievanceEmail}}; we reply to a grievance within {{grievanceReplyDays}} days. All our details are on the [contact page](/contact/).
+Write to us at {{contactEmail}}. For a grievance, write to our {{grievanceRole}} at {{grievanceEmail}}. All our details are on the [contact page](/contact/).
 
 ## 18. General
 

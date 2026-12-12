@@ -44,4 +44,4 @@ You are welcome back at any time. After your account is deleted, signing in with
 
 ## 6. Questions
 
-Write to {{grievanceEmail}} ({{grievanceName}}, {{grievanceRole}}). If you are not satisfied with our answer, you may complain to the Data Protection Board of India.
+Write to our {{grievanceRole}} at {{grievanceEmail}}. If you are not satisfied with our answer, you may complain to the Data Protection Board of India.

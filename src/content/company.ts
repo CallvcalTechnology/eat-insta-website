@@ -31,10 +31,8 @@ export const COMPANY = {
   contactEmail: fact('tech@callvcal.com', true, 'The address owners write to for support and privacy requests.'),
 
   // Grievance officer (DPDP Act 2023; IT Act 2000 s.43A and the SPDI Rules 2011)
-  grievanceName: fact('[NAME]', false, 'The person who answers privacy questions and grievances.'),
   grievanceRole: fact('Privacy & Grievance Officer', true, 'Their role, e.g. Grievance Officer.'),
   grievanceEmail: fact('tech@callvcal.com', true, 'Their email. It may be the same as the contact email.'),
-  grievanceReplyDays: fact('30', false, 'Days within which we answer a grievance. The SPDI Rules ask for one month at most.'),
 
   // Where data lives
   hosting: fact(

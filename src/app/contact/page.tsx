@@ -8,7 +8,7 @@ import styles from './contact.module.css';
 
 export const metadata = pageMetadata({
   title: 'Contact and grievances',
-  description: 'How to reach Eatinsta by email for support, payments and privacy requests, and who our grievance officer is.',
+  description: 'How to reach Eatinsta by email for support, payments and privacy requests, and where to send a privacy request or a grievance.',
   path: '/contact/',
 });
 
@@ -81,32 +81,6 @@ export default function ContactPage() {
           </dl>
         </section>
 
-        <section aria-labelledby="grievance" className={styles.wide}>
-          <h2 id="grievance">Grievance officer</h2>
-          <p>
-            For a privacy request or a complaint about how we handle your data, write to our grievance officer. We reply
-            within <Fact name="grievanceReplyDays" /> days.
-          </p>
-          <dl className={styles.facts}>
-            <div>
-              <dt>Name</dt>
-              <dd>
-                <Fact name="grievanceName" />, <Fact name="grievanceRole" />
-              </dd>
-            </div>
-            <div>
-              <dt>Email</dt>
-              <dd>
-                <Reach name="grievanceEmail" href={emailHrefFor(COMPANY.grievanceEmail)} />
-              </dd>
-            </div>
-          </dl>
-          <p>
-            So that we can find your store, write from the email address of the Google account you use with Eatinsta,
-            or tell us your store’s name or your activation key’s short name. If you are not satisfied with our answer,
-            you may complain to the Data Protection Board of India.
-          </p>
-        </section>
       </div>
     </>
   );
