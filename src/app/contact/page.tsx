@@ -1,15 +1,14 @@
 import { Fact } from '@/components/fact';
 import { PageHead } from '@/components/page-head';
-import { WhatsAppButton } from '@/components/whatsapp-button';
 import { COMPANY } from '@/content/company';
-import { emailHrefFor, phoneHrefFor, whatsappHref } from '@/lib/contact-links';
+import { emailHrefFor } from '@/lib/contact-links';
 import { pageMetadata } from '@/lib/page-metadata';
 import type { FactName } from '@/content/company';
 import styles from './contact.module.css';
 
 export const metadata = pageMetadata({
   title: 'Contact and grievances',
-  description: 'How to reach Eatinsta for support, payments and privacy requests, and who our grievance officer is.',
+  description: 'How to reach Eatinsta by email for support, payments and privacy requests, and who our grievance officer is.',
   path: '/contact/',
 });
 
@@ -29,14 +28,8 @@ export default function ContactPage() {
     <>
       <PageHead title="Contact and grievances">
         <p className={styles.lead}>
-          Questions about the app, a payment, or your data: write or message us, and a person answers.
+          Questions about the app, a payment, or your data: write to us, and a person answers.
         </p>
-        {/* Until the number is confirmed the button would only lead back to this page. */}
-        {whatsappHref() && (
-          <div className={styles.action}>
-            <WhatsAppButton />
-          </div>
-        )}
       </PageHead>
 
       <div className={`wrap ${styles.grid}`}>
@@ -47,24 +40,6 @@ export default function ContactPage() {
               <dt>Email</dt>
               <dd>
                 <Reach name="contactEmail" href={emailHrefFor(COMPANY.contactEmail)} />
-              </dd>
-            </div>
-            <div>
-              <dt>Phone</dt>
-              <dd>
-                <Reach name="phone" href={phoneHrefFor(COMPANY.phone)} />
-              </dd>
-            </div>
-            <div>
-              <dt>WhatsApp</dt>
-              <dd>
-                <Fact name="whatsapp" />
-              </dd>
-            </div>
-            <div>
-              <dt>Hours</dt>
-              <dd>
-                <Fact name="supportHours" />
               </dd>
             </div>
           </dl>

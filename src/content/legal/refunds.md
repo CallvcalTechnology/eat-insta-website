@@ -31,7 +31,7 @@ If your account is on manual billing by agreement with us, refunds are as agreed
 
 ## 4. How to ask for a refund
 
-Write to {{contactEmail}}, or message us on WhatsApp, from the email address of the Google account you use with Eatinsta, with:
+Write to {{contactEmail}}, from the email address of the Google account you use with Eatinsta, with:
 
 - the date and the amount of the payment;
 - the Razorpay payment ID, if you have it (it starts with “pay\_”);

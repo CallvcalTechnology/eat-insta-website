@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { emailHref, whatsappHref } from '@/lib/contact-links';
+import { emailHref } from '@/lib/contact-links';
 import { Brand } from './brand';
 import { Fact } from './fact';
 import styles from './site-chrome.module.css';
@@ -12,7 +12,6 @@ const POLICIES = [
 ];
 
 export function SiteFooter() {
-  const wa = whatsappHref();
   const mail = emailHref();
   return (
     <footer className={styles.footer}>
@@ -45,11 +44,6 @@ export function SiteFooter() {
             <li>
               <Link href="/contact/">Contact and grievances</Link>
             </li>
-            {wa && (
-              <li>
-                <a href={wa}>WhatsApp</a>
-              </li>
-            )}
             {mail && (
               <li>
                 <a href={mail}>

@@ -22,16 +22,13 @@ const fact = (value: string, confirmed: boolean, note: string): CompanyFact => (
 export const COMPANY = {
   // Who we are
   legalName: fact('Callvcal Technology Private Limited', true, 'The registered company that owns Eatinsta, exactly as registered.'),
-  registeredAddress: fact('Guntur, Andhra Pradesh, India', true, 'The registered office address, in one line.'),
+  registeredAddress: fact('D.No. 18-18-87/2, Mufti Street, Chin Bazaar, Lala Peta, Guntur, Andhra Pradesh – 522003, India', true, 'The registered office address, in one line.'),
   headOffice: fact('Hosa Road, Bengaluru, Karnataka, India', true, 'Where the company works from, as the privacy policy gives it.'),
-  registration: fact('[CIN OR REGISTRATION NUMBER]', false, 'CIN for a company, LLPIN for an LLP, or the registration number.'),
-  gstin: fact('[GSTIN]', false, 'The company’s GSTIN, shown on the contact page. Write "Not registered" if there is none.'),
+  registration: fact('CIN U93000AP2022PTC122125', true, 'CIN for a company, LLPIN for an LLP, or the registration number.'),
+  gstin: fact('37AAKCC4309B1ZZ', true, 'The company’s GSTIN, shown on the contact page. Write "Not registered" if there is none.'),
 
-  // How to reach us
+  // How to reach us: email only. No phone or WhatsApp number is published (owner, 2026-12-12).
   contactEmail: fact('tech@callvcal.com', true, 'The address owners write to for support and privacy requests.'),
-  phone: fact('[PHONE NUMBER]', false, 'A phone number with +91, for the contact page.'),
-  whatsapp: fact('[WHATSAPP NUMBER]', false, 'The WhatsApp number with + and the country code, e.g. +91 98xxx xxxxx.'),
-  supportHours: fact('10 am to 7 pm, Monday to Saturday', false, 'When someone answers WhatsApp and the phone.'),
 
   // Grievance officer (DPDP Act 2023; IT Act 2000 s.43A and the SPDI Rules 2011)
   grievanceName: fact('[NAME]', false, 'The person who answers privacy questions and grievances.'),

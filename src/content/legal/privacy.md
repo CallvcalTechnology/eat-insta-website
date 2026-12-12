@@ -626,7 +626,7 @@ For privacy-related questions, complaints, data access requests, correction requ
 - **Email:** tech@callvcal.com
 - **Website:** https://eatinsta.com
 - **Head Office:** Hosa Road, Bengaluru, Karnataka, India.
-- **Registered Office:** Guntur, Andhra Pradesh, India.
+- **Registered Office:** D.No. 18-18-87/2, Mufti Street, Chin Bazaar, Lala Peta, Guntur, Andhra Pradesh – 522003, India.
 
 We will acknowledge and address complaints within the timelines prescribed under applicable laws.
 
@@ -635,10 +635,10 @@ We will acknowledge and address complaints within the timelines prescribed under
 EatInsta is a product ecosystem operated by:
 
 - Callvcal Technology Private Limited
-- Registered in India.
+- Registered in India. CIN U93000AP2022PTC122125. GSTIN 37AAKCC4309B1ZZ.
 - **Website:** https://eatinsta.com
 - **Email:** tech@callvcal.com
 - **Head Office:** Hosa Road, Bengaluru, Karnataka, India.
-- **Registered Office:** Guntur, Andhra Pradesh, India.
+- **Registered Office:** D.No. 18-18-87/2, Mufti Street, Chin Bazaar, Lala Peta, Guntur, Andhra Pradesh – 522003, India.
 
 All EatInsta products, applications, platforms and associated services are operated subject to applicable terms, conditions and privacy requirements.

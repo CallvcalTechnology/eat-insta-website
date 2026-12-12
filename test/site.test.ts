@@ -1,8 +1,8 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { COMPANY, type CompanyFact } from '@/content/company';
-import { emailHrefFor, whatsappHrefFor } from '@/lib/contact-links';
+import type { CompanyFact } from '@/content/company';
+import { emailHrefFor } from '@/lib/contact-links';
 import { fillFacts, headingsOf } from '@/lib/fill';
 import { LEGAL_DOCS, loadLegal, type LegalKey } from '@/lib/legal';
 import { SAMPLE_BILL, workOutBill } from '@/lib/sample-bill';
@@ -40,7 +40,7 @@ describe('legal texts', () => {
   });
 
   it('marks an unsettled fact for the renderer and escapes its brackets', () => {
-    expect(fillFacts('GSTIN {{gstin}}.')).toBe('GSTIN [\\[GSTIN\\]](tbc:gstin).');
+    expect(fillFacts('Courts at {{jurisdictionCity}}.')).toBe('Courts at [\\[CITY\\]](tbc:jurisdictionCity).');
   });
 
   it('reads the contents list from ## headings only', () => {
@@ -81,15 +81,10 @@ describe('claims the site must never make (EATINSTA_BUSINESS_SITE_DESIGN §3, §
 });
 
 describe('contact links', () => {
-  it('opens WhatsApp only for a confirmed number with its country code', () => {
-    expect(whatsappHrefFor(COMPANY.whatsapp)).toBeNull();
-    expect(whatsappHrefFor(settled('98765 43210'))).toBeNull();
-    expect(whatsappHrefFor(settled('+91 98765 43210'), 'Hi')).toBe('https://wa.me/919876543210?text=Hi');
-  });
-
   it('opens email only for a confirmed real address', () => {
     expect(emailHrefFor(settled('not an address'))).toBeNull();
     expect(emailHrefFor(settled('help@eatinsta.com'))).toBe('mailto:help@eatinsta.com');
+    expect(emailHrefFor(settled('help@eatinsta.com'), 'A b')).toBe('mailto:help@eatinsta.com?subject=A%20b');
   });
 });
 

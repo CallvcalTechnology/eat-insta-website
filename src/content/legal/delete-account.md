@@ -10,7 +10,7 @@ Neither of these changes or deletes a single bill on your phone, and billing kee
 
 ## 2. Deleting your Eatinsta account
 
-To delete your account and everything we hold with it, write to {{contactEmail}}, or message us on WhatsApp, **from the email address of the Google account you use with Eatinsta**, saying “Delete my Eatinsta account”. Include your store’s name, or your activation key’s short name, so that we can find it.
+To delete your account and everything we hold with it, write to {{contactEmail}}, **from the email address of the Google account you use with Eatinsta**, saying “Delete my Eatinsta account”. Include your store’s name, or your activation key’s short name, so that we can find it.
 
 We confirm the request with you, and then, within {{deletionDays}}, delete:
 

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { ButtonLink } from '@/components/button-link';
 import { BillPair } from '@/components/drawings/bill-pair';
-import { WhatsAppButton } from '@/components/whatsapp-button';
+import { EmailButton } from '@/components/email-button';
 import styles from './home.module.css';
 
 /*
@@ -51,7 +51,7 @@ export default function HomePage() {
             internet, and your customers’ details are never sent to us.
           </p>
           <div className={styles.actions}>
-            <WhatsAppButton />
+            <EmailButton />
             <ButtonLink href="#your-data" variant="secondary">
               See what Eatinsta receives
             </ButtonLink>
@@ -145,12 +145,12 @@ export default function HomePage() {
         </h2>
         <div className={styles.splitBody}>
           <ol className={styles.steps}>
-            <li>Message us on WhatsApp, and we send you the app.</li>
+            <li>Email us, and we send you the app.</li>
             <li>Continue with Google in the app, or type the activation key we give you.</li>
             <li>Add your menu and your printer. This needs no internet.</li>
             <li>Start billing.</li>
           </ol>
-          <WhatsAppButton />
+          <EmailButton />
         </div>
       </section>
     </>
