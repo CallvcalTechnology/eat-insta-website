@@ -6,7 +6,7 @@ import { emailHrefFor, whatsappHrefFor } from '@/lib/contact-links';
 import { fillFacts, headingsOf } from '@/lib/fill';
 import { LEGAL_DOCS, loadLegal, type LegalKey } from '@/lib/legal';
 import { SAMPLE_BILL, workOutBill } from '@/lib/sample-bill';
-import { robotsFor, sitemapFor } from '@/lib/site';
+import { isIndexed, robotsFor, sitemapFor } from '@/lib/site';
 import { slugify } from '@/lib/slug';
 
 const settled = (value: string): CompanyFact => ({ value, confirmed: true, note: '' });
@@ -92,10 +92,13 @@ describe('contact links', () => {
 });
 
 describe('search engines', () => {
-  it('only production is indexed and has a sitemap', () => {
-    expect(robotsFor('https://eatinsta.com', 'qa')).toEqual({ rules: { userAgent: '*', disallow: '/' } });
-    expect(sitemapFor('https://eatinsta.com', 'qa')).toEqual([]);
-    expect(robotsFor('https://eatinsta.com', 'production').sitemap).toBe('https://eatinsta.com/sitemap.xml');
-    expect(sitemapFor('https://eatinsta.com', 'production').map((e) => e.url)).toContain('https://eatinsta.com/privacy/');
+  it('only a launch-ready production build is indexed and has a sitemap', () => {
+    expect(isIndexed('qa', true)).toBe(false);
+    expect(isIndexed('production', false)).toBe(false);
+    expect(isIndexed('production', true)).toBe(true);
+    expect(robotsFor('https://eatinsta.com', false)).toEqual({ rules: { userAgent: '*', disallow: '/' } });
+    expect(sitemapFor('https://eatinsta.com', false)).toEqual([]);
+    expect(robotsFor('https://eatinsta.com', true).sitemap).toBe('https://eatinsta.com/sitemap.xml');
+    expect(sitemapFor('https://eatinsta.com', true).map((e) => e.url)).toContain('https://eatinsta.com/privacy/');
   });
 });

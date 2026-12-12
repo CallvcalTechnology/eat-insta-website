@@ -1,0 +1,16 @@
+# From pos-business 3fd235c (deploy/server/apache-vhost.conf.example), changed for the website: its domains, port, site and log names, and www. as an alias; keep the rest in step.
+# Apache site for the website. Production: eatinsta.com and www.eatinsta.com -> 127.0.0.1:4160.
+#   sudo cp apache-vhost.conf.example /etc/apache2/sites-available/eatinsta-pos-website.conf
+#   sudo a2ensite eatinsta-pos-website && sudo apache2ctl configtest && sudo systemctl reload apache2
+#   sudo certbot --apache -d eatinsta.com -d www.eatinsta.com --redirect   (adds the :443 site and the redirect)
+
+<VirtualHost *:80>
+    ServerName eatinsta.com
+    ServerAlias www.eatinsta.com
+    ProxyPreserveHost On
+    RequestHeader set X-Forwarded-Proto "https"
+    ProxyPass / http://127.0.0.1:4160/
+    ProxyPassReverse / http://127.0.0.1:4160/
+    ErrorLog ${APACHE_LOG_DIR}/eatinsta-pos-website-error.log
+    CustomLog ${APACHE_LOG_DIR}/eatinsta-pos-website-access.log combined
+</VirtualHost>

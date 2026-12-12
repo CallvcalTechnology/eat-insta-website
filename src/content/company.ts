@@ -88,6 +88,12 @@ export function isSettled(f: CompanyFact): boolean {
   return f.confirmed && !isPlaceholder(f.value) && f.value.trim() !== '';
 }
 
+/** Every fact confirmed and every legal text signed off: what `npm run check:launch` checks. */
+export function isLaunchReady(): boolean {
+  const facts: CompanyFact[] = Object.values(COMPANY);
+  return facts.every(isSettled) && Object.values(LEGAL_REVIEW).every(Boolean);
+}
+
 /** The value as the page prints it, and whether to mark it as still to be confirmed. */
 export function factFor(name: FactName): { text: string; pending: boolean } {
   const f: CompanyFact = COMPANY[name];

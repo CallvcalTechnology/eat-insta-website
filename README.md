@@ -51,24 +51,33 @@ signed off. Point the public domain at the site only once it passes.
 
 ## Deploy
 
-`npm run build` with these set (see `.env.example`):
+The site is live-only (no qa): **https://eatinsta.com**, served by an nginx container on the
+shared Eatinsta server, behind Apache. Push the `production` branch and GitHub Actions
+(`.github/workflows/deploy.yml`) typechecks, lints, tests, builds the image, pushes it to ECR
+(`572638914162.dkr.ecr.ap-south-1.amazonaws.com/eatinsta-website`, tags `production-<sha>` and
+`latest`) and runs `deploy/server/deploy.sh` on the server. Pushing `main` deploys nothing.
 
-- `NEXT_PUBLIC_SITE_URL`: the public address, e.g. `https://eatinsta.com`;
-- `NEXT_PUBLIC_SITE_ENV=production`: only then do search engines get to index it. Any other value
-  serves a `robots.txt` that disallows everything, which is right for qa.
+| | |
+|---|---|
+| Server folder | `/var/www/eatinsta_pos/website` |
+| Container | `eatinsta-pos-website`, 127.0.0.1:4160 → nginx :8080, read-only, 64 MB |
+| Apache site | `eatinsta-pos-website` (+ `-le-ssl`): eatinsta.com and www.eatinsta.com |
+| Health | `/healthz` answers `ok` |
 
-Then serve `out/` as static files from any web server (Apache, Nginx, S3 + CloudFront). Because
-`trailingSlash` is on, `/privacy/` is `out/privacy/index.html` and needs no rewrite rules.
-Set the security headers in the server, for example in Apache:
+On the server, in the folder: `./status.sh`, `./logs.sh`, `./deploy.sh` (redeploy `latest`),
+`IMAGE_TAG=production-<sha> ./deploy.sh` (roll back to one build). A deploy whose container does
+not answer `/healthz` puts the previous one back.
 
-```apache
-Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'"
-Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
-Header always set X-Content-Type-Options "nosniff"
-Header always set Referrer-Policy "strict-origin-when-cross-origin"
-Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
-ErrorDocument 404 /404.html
-```
+The workflow needs, under the repository's Settings → Secrets and variables → Actions, the same
+values as pos-business: secrets `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY` (the `ecr` IAM
+user) and `SSH_PRIVATE_KEY`; variables `SSH_HOST` (`13.205.83.22`) and `SSH_KNOWN_HOSTS`.
+
+Search engines are told to stay away (`robots.txt` disallows everything, no sitemap) until the
+build is production **and** `npm run check:launch` would pass, so draft pages with placeholders
+are reachable by reviewers but never indexed.
+
+The security headers (Content-Security-Policy and the rest) are set by nginx,
+`deploy/nginx/headers.conf`; HTTPS and its redirect are Apache's (certbot).
 
 After it is live, give the URLs to:
 
