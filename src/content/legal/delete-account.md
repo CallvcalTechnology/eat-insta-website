@@ -1,4 +1,4 @@
-This page tells you how to stop sending data to Eatinsta, how to have Eatinsta erase what it holds, and how to delete your Eatinsta account. It applies to the EatInsta POS IQ app and Eatinsta Insights. What each choice keeps and removes is set out in full in our [privacy policy](/privacy/).
+This page tells you how to stop sending data to Eatinsta, how to have Eatinsta erase what it holds, and how to delete your Eatinsta account. It applies to the EatInsta POS IQ app and Eatinsta Insights. Our [privacy policy](/privacy/) covers how we handle and keep information more generally.
 
 ## 1. What you can do yourself, in the app
 

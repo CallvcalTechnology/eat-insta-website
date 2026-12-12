@@ -86,6 +86,12 @@ export default function ContactPage() {
               </dd>
             </div>
             <div>
+              <dt>Head office</dt>
+              <dd>
+                <Fact name="headOffice" />
+              </dd>
+            </div>
+            <div>
               <dt>Registration</dt>
               <dd>
                 <Fact name="registration" />

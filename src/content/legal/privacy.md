@@ -1,248 +1,644 @@
-This policy explains what personal data Eatinsta handles, why, for how long, and what you can do about it. It is written for India’s Digital Personal Data Protection Act, 2023 (the “DPDP Act”) and its Rules, and for the Information Technology Act, 2000 and the rules made under it.
+- **Website:** https://eatinsta.com
+- **Company:** Callvcal Technology Private Limited
+- **Last updated:** 7 December 2026
 
-A “store” in this policy is any restaurant, café or shop that uses EatInsta POS IQ, which is what the app calls it too.
+## 1. Introduction
 
-## 1. Who we are
+Welcome to EatInsta, a technology ecosystem operated by Callvcal Technology Private Limited ("Callvcal", "we", "our", or "us").
 
-EatInsta POS IQ (“Eatinsta”, “we”, “us”) is a billing app for stores, made by {{legalName}}, {{registeredAddress}} (registration: {{registration}}). For the personal data described here, we decide why and how it is processed: under the DPDP Act we are the **Data Fiduciary** (for your staff’s names, see section 8a).
+EatInsta provides an integrated digital ecosystem for restaurants, retailers, consumers, merchants, delivery partners and businesses.
 
-Contact for anything in this policy: {{contactEmail}}, {{phone}}.
+Our ecosystem includes:
 
-The person who answers privacy questions and grievances: {{grievanceName}}, {{grievanceRole}}, {{grievanceEmail}}.
+- **EatInsta POS IQ** – Offline-first restaurant and retail point-of-sale software.
+- **EatInsta POS** – Restaurant billing, inventory and business management application.
+- **EatInsta ECOM** – E-commerce solutions for electronics, garments and other retail categories.
+- **EatInsta User App** – Consumer application for discovering and purchasing products and services.
+- **EatInsta Delivery Network** – Delivery services facilitated through independent third-party delivery partners.
+- **EatInsta Ads** – Advertising and promotional services for businesses.
+- **EatInsta Website and Merchant Dashboard** – Online platforms for business management, reporting, analytics and account activities.
 
-## 2. What this policy covers
+We respect your privacy and are committed to protecting personal information collected through our applications, websites, software and services.
 
-- The EatInsta POS IQ app for Android, during our **pilot**. Each store uses an **activation key** (section 4a).
-- The small set of facts the app sends us about each install (the “**check-in**”).
-- What happens when you **verify** your store with us, using your Google account.
-- The **sales** your store’s counter phone sends us after you verify, if you leave that on (section 4b).
-- **Eatinsta Insights**, our website where you see those sales (section 5a).
-- Paying for an Eatinsta plan (section 4a).
-- This website (section 5b).
+This Privacy Policy explains what information we collect, why we collect it, how we use it, when we share it, how we protect it and what choices and rights you have.
 
-It does **not** cover the data your store keeps about its own customers. That data is not sent to us (section 3). For your customers’ details, your store is the one that decides how they are used, and you are responsible for using them lawfully.
+By accessing or using EatInsta services, you acknowledge that you have read this Privacy Policy.
 
-## 3. What stays on your phone
+## 2. Scope of This Privacy Policy
 
-These stay **only on your phone**, in an encrypted database, and are never sent to us:
+This policy applies to all individuals and organisations interacting with the EatInsta ecosystem, including:
 
-- your customers: their names, phone numbers, email, addresses, map links, birthdays, notes, and their credit and dues;
-- any link from a bill or a payment to a customer, and the buyer’s details printed on a bill;
-- the notes and reasons typed as text on orders, bills and cancellations;
-- your staff’s phone numbers, email, dates of birth, usernames, employee codes, gender, joining dates and shifts, and their PINs and passwords themselves;
-- your recovery code, kitchen tickets, stock and suppliers, and your backups;
-- your other settings (printers, kitchen, POS controls);
-- your store’s address, phone number, email, FSSAI number, legal name and UPI ID, as saved in its settings. (A contact number you choose to type at sign-up is sent with the check-in, section 4. It is optional and it is not a way of signing in.)
+- Customers purchasing products through EatInsta.
+- Restaurant and retail business owners.
+- Employees, managers, cashiers and authorised business staff.
+- Users of EatInsta POS IQ and other POS applications.
+- Merchants selling products through EatInsta ECOM.
+- Third-party delivery partners interacting with EatInsta orders.
+- Visitors to eatinsta.com and associated websites.
+- Advertisers and businesses using EatInsta Ads.
+- Individuals contacting our customer support team.
 
-**Your sales are sent to us only after you verify, and only while you leave them on**, and only what section 4b lists. You can stop that at any time (section 7).
+This policy applies to information collected online, through mobile applications, desktop applications, local network operations, customer support and other associated services.
 
-Backups you export are files you control. Staff phones that join your counter phone over your store’s Wi-Fi share data with that phone directly, not through us. Only the counter phone sends sales to us, and they include the bills made on the staff phones.
+Individual services may provide additional privacy disclosures where required.
 
-## 4. What the app sends us (the check-in)
+## 3. Information We Collect
 
-Whenever the phone that holds your activation key has internet, the app sends us these facts, and only these:
+Depending on which EatInsta service you use, we may collect the following categories of information.
 
-| What | Example | Why |
-|---|---|---|
-| Your activation key and its short name | EIK-7K3Q | To know which store this is |
-| A random ID for this install, and a secret that proves it is the same install | (random) | So no one else can send facts in your install’s name |
-| A random ID the app made for your store | (random) | To tell a reinstall apart from a second store |
-| Your store’s name | Spice Garden | To recognise you when you contact us |
-| A contact number for your store, if you type one at sign-up (optional) | +91 98xxxxxx10 | To contact you about the pilot and support |
-| The app’s version | 1.0.0 (1) | To support you and plan updates |
-| Your phone’s make, model and Android version | realme RMX3660, Android 15 | To fix problems on particular phones |
-| When the app was first used and last used on this phone | dates | To know whether the app is in use |
-| Whether you verified with your Google account, and the email address it gave us | Verified with Google | See section 5 |
-| Counts (numbers only) | menu items 42; staff 3; devices 2; bills in the last 7 days 120 | To understand how the app is used |
-| Which version of the privacy notice you agreed to, and when | 2026-12-07 | To show that you agreed |
-| The difference between your phone’s clock and ours | 3 minutes fast | Wrong clocks cause billing problems we may need to help with |
+### 3.1 Personal and Account Information
 
-We record when each check-in reaches us.
+- Full name.
+- Mobile number.
+- Email address.
+- Account username and authentication information.
+- Profile photograph, if provided.
+- Business name and business contact information.
+- Billing and business addresses.
+- Account preferences and settings.
 
-The **counts** are totals only: never item names, prices, customer names or bill contents. When we change the list of counts, we update this table and the in-app notice.
+### 3.2 Customer and Order Information
 
-**We do not store your IP address** for check-ins or sales uploads. Our server keeps it in memory for a short time only, to limit abuse (rate limiting).
+When customers purchase products or services through EatInsta, we or the relevant merchant may process:
 
-## 4a. Your account, your activation key and paying for a plan
+- Order details and order history.
+- Purchased products and quantities.
+- Product preferences.
+- Delivery address and contact details.
+- Billing information.
+- Payment status and transaction references.
+- Refund, cancellation and complaint records.
+- Customer feedback and ratings.
+- Loyalty or promotional activity, where available.
 
-Your activation key belongs to your Eatinsta account. There are two ways to get one:
+### 3.3 Merchant and Business Information
 
-- **You start with Google in the app.** We create your account from what Google tells us (your name, email address and Google account ID) and issue your key to it. The app shows you the key so you can keep it.
-- **You ask us, and we add you.** We record your name, the email address of the Google account you will use, a mobile number if you give one, and our own note. We create your account and its key, and we may send the key by WhatsApp. Only that Google account can later connect your store online.
+For merchants using EatInsta POS, ECOM or business management services, we may collect:
 
-**Paying for a plan.** When you pay for an Eatinsta plan in the app, the payment is handled by Razorpay. We receive and keep the order and payment references, the plan, the amount, any discount code used, and when it was paid, linked to your account. We never see your card, UPI or bank details.
+- Business and outlet information.
+- Product catalogues and categories.
+- Product prices and stock information.
+- Sales and transaction records.
+- GST and applicable tax information.
+- Inventory and purchase records.
+- Employee and staff account details.
+- Business reports and performance information.
+- Customer records maintained by the merchant.
+- Subscription, licence and billing information.
 
-## 4b. Your sales (after you verify)
+### 3.4 Device and Technical Information
 
-The app’s notice has a second box, **“Also send sales to Eatinsta Insights”**, which is ticked when the screen opens. If you leave it ticked, then once you have verified (section 5), and while **“Send sales to Eatinsta”** stays on, the phone that holds your activation key sends us your store’s sales whenever it has internet. If you clear the box, nothing in this section is sent until you turn the switch on. You can turn it off at any time (section 7). It never blocks or slows billing.
+Depending on the application and permissions granted, we may process:
 
-| What | Example | Why |
-|---|---|---|
-| Your bills: their numbers and series, items, quantities, prices, discounts, charges, taxes, round-off and totals, the order type, the table and the number of guests | A/2627/000123: 2 × Paneer Tikka, ₹480 | To show you your sales, top items, busy hours and taxes on Eatinsta Insights |
-| Payments: the method (cash, UPI, card, on credit) and the amount | UPI ₹480 | Payment reports |
-| Voids, refunds and cancellations, with the reason you chose from your list | Customer left | Discount and void reports |
-| Your menu’s items, sizes, categories and tax rates, with their prices, MRP and cost price, each item’s description, its code (SKU) and when it is served (not your stock) | Paneer Tikka, ₹240, MRP ₹260, Lunch | To name items and categories in your reports |
-| Your staff’s names and roles, whether each one signs in with a PIN, and who billed or served each order | Ravi, Cashier | Staff-wise sales |
-| Your tables and areas, the names of your phones and bill series, and your payment methods’ names | Table 4, Counter phone, A/ | To name them in reports, and to check our figures against your phone’s |
-| Your store’s name, city, state, GSTIN, GST registration type and billing settings (time zone, when your business day starts, round-off, service charge) | Spice Garden, Pune, 27 | To count each business day correctly and to show your store |
-| Details of each upload: when it reached us, your app version, the difference between your phone’s clock and ours, and the day totals and counts your phone worked out | 12 Dec: 41 bills | To check that what we hold matches your phone |
+- Device model and operating system.
+- Application version.
+- Device identifiers and installation identifiers.
+- IP address.
+- Browser type and version.
+- Network connectivity information.
+- Crash reports and diagnostic information.
+- Application usage and interaction logs.
+- Security and authentication logs.
 
-**Never sent:**
+### 3.5 Location Information
 
-- your customers’ names, phone numbers, email, addresses or map links;
-- any link from a bill or a payment to a customer, and the buyer’s details on a bill;
-- notes and reasons typed as text;
-- your staff’s phone numbers, email, dates of birth, usernames, employee codes, gender, joining dates and shifts, and their PINs and passwords themselves;
-- your store’s address, phone number, email, FSSAI number, legal name and UPI ID;
-- your stock.
+Location information may be processed when required for:
 
-The app removes these before it sends anything, and our server removes them again if any arrive.
+- Finding nearby stores and restaurants.
+- Showing relevant products and services.
+- Delivery address identification.
+- Order delivery coordination.
+- Location-based business discovery.
+- Delivery partner operations.
 
-Staff phones joined over Wi-Fi send nothing themselves; their bills reach us through the counter phone.
+Location access depends on device permissions and the relevant service functionality.
 
-## 5. When you verify (optional)
+We do not intend to collect precise location continuously unless a specific feature requires it and the relevant permissions have been granted.
 
-The app may offer to verify you. It does this right after sign-up when you are online, and later as a reminder. You can skip it; the app and billing keep working either way.
+## 4. EatInsta POS IQ — Offline-First Privacy Architecture
 
-Verifying is done **with your Google account**, and that is the only way: Google tells us your name, your email address and your Google account ID. We never see your Google password. Google’s handling of your data is covered by Google’s own privacy policy. We do not send codes by SMS and we do not use your mobile number to sign you in.
+EatInsta POS IQ is designed as an offline-first point-of-sale system.
 
-Verifying creates or signs you into **an Eatinsta account and a business named after you**. The account holds your name and the email address of your Google account. For security, each sign-in records the time, the IP address and the app or browser that signed in. The app signs out of that account straight after verifying and keeps no sign-in on your phone.
+Unlike conventional cloud-dependent POS solutions, its core business operations can run locally without requiring an active internet connection or a continuously available cloud server.
 
-We then link your install to your account and record how and when you verified.
+### 4.1 Local Data Storage
 
-**Verifying also links your store to that account**, so that you can see it on Eatinsta Insights. If you left the sales box ticked, it also starts the sales upload (section 4b). For the upload, the phone receives a secret “device token”. The phone keeps it, and we keep only a scrambled (hashed) form of it. If you later verify with a different account, the upload stops until you contact us.
+EatInsta POS IQ uses local storage to maintain operational information on the authorised device or local system.
 
-## 5a. Eatinsta Insights
+Depending on the configuration, locally stored information may include:
 
-Eatinsta Insights is our website where you see your store’s sales.
+- Product and category information.
+- Sales and billing records.
+- Inventory information.
+- Order details.
+- Customer information.
+- Business settings.
+- Staff and operational records.
 
-- **You sign in** with the same Google account you verified with in the app. The website only signs in: it never creates an account.
-- You see only the stores linked to your account, and those of accounts you belong to where you are allowed to see reports.
-- For security, each sign-in records the time, the IP address and the browser, as section 5 says.
-- The website keeps your sign-in in your browser’s storage until you sign out. Signing out removes it.
-- **Our administrators can also see each store’s sales**, to support you and to check that the upload works.
+### 4.2 Local Network Communication
 
-## 5b. This website
+EatInsta POS IQ can support communication between authorised devices connected to a common local Wi-Fi router or network.
 
-This website sets no cookies, and runs no analytics, advertising or tracking scripts. Its fonts are served from our own server. Like any web server, ours may keep standard request logs (the IP address, the time, the page asked for and the browser) for at most {{webLogDays}}, to keep the site secure.
+The system may use a local Node.js service and SQLite database architecture to facilitate communication and local data management.
 
-## 6. Why we use it (purposes)
+This enables supported devices to exchange business information within the local network without requiring continuous cloud connectivity.
 
-We use the data in sections 4, 4a, 4b and 5 only to:
+### 4.3 Optional Online Data Synchronisation
 
-1. run the pilot: know which stores use Eatinsta, which version, and how much;
-2. support you when you contact us, and contact you about the pilot or problems that affect you;
-3. check that an activation key is being used as agreed (one key per store), and stop misuse;
-4. show you your store’s sales and reports on Eatinsta Insights;
-5. check that the sales we hold match your phone’s own figures, and fix the upload when they do not;
-6. take payment for your plan and keep the records the law asks us to keep;
-7. keep the service secure (for example, limits on how often a phone may send).
+EatInsta POS IQ allows business owners to choose whether to transmit selected business information to EatInsta's online services.
 
-We do **not** sell your data, show you advertising, share your sales with anyone else, or build profiles of you for anyone else.
+When the merchant enables online synchronisation, selected information may be transmitted to our servers to provide:
 
-## 7. Your consent
+- Online sales reports.
+- Business activity monitoring.
+- Website-based reporting dashboards.
+- Sales performance analysis.
+- Remote business visibility.
+- Other enabled online reporting features.
 
-We ask for your consent on the app’s “Your data and Eatinsta” screen at sign-up, before anything is sent. Stores that signed up before this policy are asked when they add their activation key. You agree by ticking the first box. The second box, “Also send sales to Eatinsta Insights”, is ticked when the screen opens; you may clear it and still agree.
+The information transmitted depends on the merchant's selected settings and the features activated.
 
-**This is version 2026-12-07.** If you agreed to the earlier version (2026-12-01), the app asks you once to agree to this one. Until you do, it sends nothing, and billing keeps working.
+**Important:** Core offline operations do not automatically mean that business information is transmitted to EatInsta servers. Online reporting and synchronisation depend on the applicable configuration and user activation.
 
-During the pilot, agreeing is needed to sign up with an activation key, because the pilot exists to learn how the app is used. The sales upload has its own box, which you can clear at sign-up, and its own switch afterwards.
+Merchants are responsible for managing access to their local devices, protecting their local databases and controlling who can access their business information.
 
-**You can withdraw your consent at any time**, as easily as you gave it, with two switches.
+## 5. Information Collected Through EatInsta Applications
 
-**“Send install facts to Eatinsta”** (Account › Eatinsta activation). When you turn it off:
+### 5.1 EatInsta User App
 
-- the app stops sending check-ins, and stops the sales upload too;
-- the app asks whether we should also erase the sales we hold (below);
-- the next time it has internet, it asks us to erase this install’s facts;
-- we erase the store name, any contact number and email, the phone model, the counts and the check-in history;
-- we keep the activation key’s record (the name and number you gave us when we issued it) and the random install ID. Ask us to erase that record too;
-- for that install we also keep the app version and build, the platform, the dates of its first and last check-in, the number of check-ins, and when you withdrew. None of these names you, your store or your customers;
-- we also keep the record of your consent (which notice you agreed to, and when), because the law asks us to be able to show it.
+The EatInsta User App allows consumers to discover businesses and purchase products and services.
 
-**“Send sales to Eatinsta”** (Account › Eatinsta Insights). When you turn it off, the app asks:
+We may process:
 
-- **Stop:** the app sends no more sales, and we keep what we already hold until you ask us to erase it, or for the period in section 10;
-- **Stop and erase:** the app sends no more sales, and we delete every sale, bill, list and figure your phone sent, with the details of each upload (app version, clock difference, upload times). You can also do this later, with “Erase sales held by Eatinsta”. We keep only your store’s random ID and the dates it was linked and erased, so that the app is told and nothing more is stored until you turn sales on again.
+- Account and profile information.
+- Mobile number and email address.
+- Product browsing and search activity.
+- Shopping cart information.
+- Order and purchase history.
+- Delivery address.
+- Payment status and transaction information.
+- Customer support communications.
+- Ratings and reviews.
+- Promotional preferences.
 
-Erased sales stay in our encrypted backups for at most {{backupPeriod}}, and are erased again if a backup is ever restored.
+We use this information to facilitate purchases, communicate order updates, improve services and provide customer support.
 
-**Billing keeps working** whatever you choose. Erasing only ever deletes Eatinsta’s copy: the bills on your phone are never touched.
+### 5.2 EatInsta POS and EatInsta POS IQ
 
-Withdrawing does not undo what was lawfully done before it.
+Our POS applications support restaurants and retail businesses.
 
-## 8. Who else handles it
+Information processed may include:
 
-We share personal data only with service providers who process it for us under contract, and only as needed:
+- Sales and billing information.
+- Product and inventory records.
+- Customer details entered by merchants.
+- Employee accounts and permissions.
+- Table and order management information.
+- Tax and discount information.
+- Payment methods and transaction status.
+- Business performance reports.
 
-| Provider | What they receive | Why |
-|---|---|---|
-| {{hosting}} | All the data in sections 4, 4a, 4b and 5 (stored) | To run our server, database and Eatinsta Insights |
-| Google | The sign-in happens with Google, which tells us your name, email address and Google account ID | To verify you and to sign you in: it is the only way we do either |
-| WhatsApp (Meta) | Your mobile number and the message with your activation key, when we send it that way | To give you your key |
-| Razorpay | Your name and email address (to fill in the payment form), the plan and amount; you give Razorpay your payment details directly | To take payment for an Eatinsta plan |
+For offline-first POS IQ, the storage and synchronisation arrangements described in Section 4 apply.
 
-We may also disclose data when the law requires it, for example to a court or a government authority with legal power to ask.
+### 5.3 EatInsta ECOM
 
-## 8a. Your staff’s names
+EatInsta ECOM supports businesses selling electronics, garments and other retail products.
 
-For your staff’s names and roles (section 4b), your store decides why they are collected, and we process them for you only to show you staff-wise sales on Eatinsta Insights. Nothing else about your staff is sent to us.
+We may process:
 
-## 9. Where it is stored
+- Merchant account information.
+- Product catalogues.
+- Product descriptions and photographs.
+- Product pricing and availability.
+- Customer enquiries.
+- Shopping cart and purchase information.
+- Order and fulfilment information.
+- Payment and refund information.
+- Shipping and delivery details.
 
-Our server and database are in {{dataLocation}}. If any provider stores data outside India, it will be in a country the Government of India has not restricted under section 16 of the DPDP Act.
+Merchants are responsible for ensuring that the product information and customer data they submit or manage are accurate and lawfully processed.
 
-## 10. How long we keep it
+### 5.4 EatInsta Ads
 
-| Data | Kept |
+EatInsta Ads allows businesses to promote their products, services, stores and offers.
+
+Depending on the advertising features used, we may process:
+
+- Advertiser account information.
+- Campaign details.
+- Advertising content and creatives.
+- Target audience preferences.
+- Advertisement impressions.
+- Clicks and engagement information.
+- Campaign performance reports.
+- Advertising payments and billing information.
+
+We may use campaign performance data to improve advertising delivery, reporting and platform effectiveness.
+
+We do not sell customers' personal information to advertisers as a standalone data product.
+
+### 5.5 Merchant Website and Online Dashboard
+
+Merchants may access online dashboards to view business information uploaded or synchronised from their POS applications.
+
+This may include:
+
+- Sales summaries.
+- Transaction activity.
+- Product performance.
+- Inventory information.
+- Business reports.
+- Outlet and employee activity.
+- Subscription information.
+
+Access is restricted according to account permissions and applicable merchant settings.
+
+## 6. Third-Party Delivery Partners
+
+EatInsta may facilitate deliveries through independent third-party delivery partners.
+
+These delivery partners provide delivery services to EatInsta merchants and customers.
+
+Depending on an order, we may share relevant information with the assigned delivery partner, including:
+
+- Customer name.
+- Customer contact number.
+- Delivery address.
+- Order identification.
+- Necessary delivery instructions.
+- Merchant pickup details.
+- Relevant order information.
+
+This information is shared to facilitate order pickup, delivery coordination and customer communication.
+
+**Independent third-party status:**
+
+- Delivery partners are independent service providers and are not automatically employees or agents of Callvcal Technology Private Limited.
+- They may have their own privacy policies and data handling practices.
+- They are responsible for handling information in accordance with applicable laws and their contractual obligations.
+- EatInsta does not authorise delivery partners to use customer information for unrelated purposes.
+
+## 7. Payment Information
+
+EatInsta may support different payment methods, including:
+
+- UPI.
+- Cash.
+- Debit and credit cards.
+- Online payment gateways.
+- Other supported payment methods.
+
+Payments may be processed by independent payment gateways, banks, UPI service providers or financial institutions.
+
+Depending on the payment integration, we may receive:
+
+- Payment status.
+- Transaction reference numbers.
+- Payment method.
+- Refund status.
+- Transaction timestamps.
+- Relevant billing information.
+
+Where payments are processed by third-party payment providers, their privacy policies and terms also apply.
+
+We do not intend to collect or store complete card numbers, CVV codes, UPI PINs or banking passwords in our application databases. Such sensitive authentication information should be handled directly by authorised payment providers.
+
+## 8. Cookies, Google Analytics and Microsoft Clarity
+
+We use or may use analytics technologies to understand how visitors interact with our websites and digital services.
+
+These technologies help us improve website performance, usability and customer experience.
+
+### 8.1 Google Analytics
+
+We use Google Analytics to understand website and application usage where implemented.
+
+Depending on configuration, Google Analytics may process:
+
+- Website visits.
+- Page views.
+- Session information.
+- Browser and device information.
+- Approximate geographical information.
+- Website interaction events.
+- Cookie-based or application installation identifiers.
+- Traffic sources and referral information.
+
+Google Analytics helps us understand website performance, visitor behaviour and service engagement.
+
+We do not intentionally transmit direct personal identifiers, such as names, mobile numbers, passwords or email addresses, to Google Analytics.
+
+Google Analytics processes information according to Google's applicable terms and privacy policies.
+
+Privacy information: https://policies.google.com/privacy
+
+### 8.2 Microsoft Clarity
+
+We use or may use Microsoft Clarity for website analytics and user experience improvement.
+
+Depending on configuration, Microsoft Clarity may collect:
+
+- Page interactions.
+- Mouse movements.
+- Click activity.
+- Scrolling behaviour.
+- Website navigation patterns.
+- Heatmap information.
+- Session recordings.
+- Browser and device information.
+
+Session recordings are interaction-based representations of website activity, not conventional live video recordings of users.
+
+We configure appropriate masking controls to prevent sensitive information, such as passwords, payment details and personal information entered into forms, from being captured.
+
+Microsoft Clarity provides masking and consent management controls, which we use as appropriate for our implementation and applicable requirements.
+
+Privacy information: https://privacy.microsoft.com/
+
+Clarity information: https://clarity.microsoft.com/privacy/
+
+### 8.3 Cookies and Tracking Technologies
+
+Our websites may use:
+
+- Essential cookies.
+- Authentication cookies.
+- Session cookies.
+- Analytics cookies.
+- Preference cookies.
+- Advertising-related identifiers, where applicable.
+
+Users can manage cookies through their browser settings and our cookie consent interface where provided.
+
+Non-essential tracking technologies will be managed according to applicable consent requirements.
+
+## 9. How We Use Your Information
+
+We may use collected information for the following purposes:
+
+- Creating and managing user accounts.
+- Providing POS and business management services.
+- Processing orders and purchases.
+- Facilitating delivery services.
+- Managing merchant accounts and outlets.
+- Providing online sales reports and analytics.
+- Managing licence keys and subscriptions.
+- Processing payments and refunds.
+- Providing customer support.
+- Improving application functionality and performance.
+- Detecting fraud, abuse and unauthorised access.
+- Maintaining platform security.
+- Managing advertising and promotional campaigns.
+- Sending important service notifications.
+- Complying with applicable legal and regulatory obligations.
+
+We will not use personal information for purposes incompatible with the purposes disclosed to users, unless permitted by applicable law.
+
+## 10. Information Sharing and Disclosure
+
+We do not sell personal information to third parties as a standalone commercial data product.
+
+However, information may be shared in the following circumstances:
+
+### 10.1 Merchants and Sellers
+
+When a customer places an order, relevant information may be shared with the merchant responsible for fulfilling that order.
+
+### 10.2 Delivery Partners
+
+Relevant order and delivery information may be shared with the assigned independent delivery partner.
+
+### 10.3 Payment Service Providers
+
+Payment information necessary to process transactions may be shared with authorised payment providers.
+
+### 10.4 Technology and Infrastructure Providers
+
+We may engage service providers for:
+
+- Cloud hosting.
+- Database infrastructure.
+- Data storage.
+- Analytics.
+- Application monitoring.
+- Customer communication.
+- Technical support.
+- Security services.
+
+These providers may process information on our behalf subject to applicable contractual and legal requirements.
+
+### 10.5 Advertising and Analytics Providers
+
+We may share or permit the collection of limited technical and usage information through advertising and analytics tools, subject to applicable permissions and consent requirements.
+
+### 10.6 Legal and Regulatory Authorities
+
+We may disclose information where reasonably necessary to:
+
+- Comply with applicable laws.
+- Respond to lawful government requests.
+- Protect users and the company.
+- Investigate fraud or security incidents.
+- Enforce our legal agreements.
+- Protect legal rights and interests.
+
+### 10.7 Business Transfers
+
+In the event of a merger, acquisition, restructuring, investment, sale of business or transfer of assets, relevant information may be transferred subject to applicable privacy laws and appropriate safeguards.
+
+## 11. Merchant Responsibilities and Customer Data
+
+Businesses using EatInsta POS and ECOM may collect and manage information relating to their own customers and employees.
+
+In these circumstances:
+
+- Merchants are responsible for the information they collect directly.
+- Merchants must provide appropriate privacy notices to their customers.
+- Merchants must obtain required permissions and consents.
+- Merchants must use customer information only for legitimate business purposes.
+- Merchants must restrict employee access to authorised business information.
+- Merchants must not use EatInsta to unlawfully collect or misuse personal information.
+
+Where Callvcal processes personal information on behalf of a merchant, it will do so according to the applicable service arrangement and documented instructions.
+
+Where Callvcal independently determines the purposes and means of processing, it will fulfil its own applicable legal responsibilities.
+
+## 12. Data Storage and Retention
+
+We retain information only for as long as reasonably necessary for the purposes described in this policy, subject to applicable legal and regulatory obligations.
+
+Retention may vary according to the information category.
+
+| Information | Retention approach |
 |---|---|
-| Check-in history (each check-in) | 180 days, then deleted automatically |
-| An install’s latest facts | Until you withdraw or ask us to erase them, or until {{installFactsAfterPilot}} after the pilot ends |
-| Activation keys we issued, with the name, number and note recorded for each | As our record of the pilot, until you ask us to erase them |
-| The record of your consent (notice version and time) | As long as we hold any data about the install, to show that you agreed |
-| Your store’s sales (section 4b) | While the upload is on and your account exists. After you stop without erasing: {{salesAfterStop}}. At most {{salesAfterPilot}} after the pilot ends. Erased as soon as you ask |
-| Upload records (devices, app versions, clock differences, figure checks) | As long as the sales they belong to |
-| The record of an erase (your store’s random ID and the dates) | As long as your account exists |
-| Payment records (section 4a) | {{paymentRecordYears}}, as tax and accounting law requires |
-| Encrypted backups of our database | At most {{backupPeriod}}; a restored backup has every erase since it re-applied |
-| Your Eatinsta account (if you verified) | Until you ask us to delete it |
-| Sign-in records | As long as needed for security, at most {{signInRecords}} |
-| This website’s request logs (section 5b) | At most {{webLogDays}} |
+| User account information | While the account remains active and as necessary afterwards |
+| Order information | For order management, disputes and legal obligations |
+| Merchant business records | According to service requirements and applicable laws |
+| POS local database | According to merchant-controlled device and backup settings |
+| Online synchronised information | According to the merchant's service configuration and retention requirements |
+| Payment references | As necessary for transaction records and legal obligations |
+| Analytics information | According to provider and account retention settings |
+| Security and technical logs | For security, troubleshooting and compliance purposes |
 
-## 11. How we protect it
+When information is no longer required, we will take appropriate steps to delete or anonymise it, subject to applicable legal retention requirements.
 
-- Data travels to us over an encrypted connection (HTTPS).
-- On your phone, the app’s data is stored in an encrypted database.
-- We store install secrets and device tokens only in hashed form.
-- Activation keys are signed, so they cannot be forged.
-- The app removes your customers’ details before it sends sales, and our server removes them again if any arrive.
-- Only the people we authorise as administrators can see installs, keys and stores’ sales, after signing in. On Eatinsta Insights, only your account’s owners, and those they allow to see reports, can see your store.
+Information stored locally on merchant-owned devices may require separate deletion by the merchant or device administrator.
 
-If a personal data breach happens, we will tell you and the **Data Protection Board of India** as the law requires.
+## 13. Data Security
 
-## 12. Your rights
+We take reasonable technical and organisational measures to protect personal information against unauthorised access, disclosure, alteration, loss and destruction.
 
-Under the DPDP Act you can:
+Depending on the service, safeguards may include:
 
-- **ask what we hold about you**, and a summary of how we use it, and with whom we have shared it;
-- **ask us to correct, complete or update it**;
-- **ask us to erase it**, unless the law requires us to keep it. You can erase your store’s sales yourself in the app (Account › Eatinsta Insights), and [delete your account](/delete-account/) by writing to us;
-- **withdraw your consent** (section 7);
-- **raise a grievance** with us, and we will reply within {{grievanceReplyDays}} days;
-- **nominate someone** to exercise these rights for you if you die or become unable to.
+- Authentication and access controls.
+- Role-based permissions.
+- Secure communication protocols.
+- Database access restrictions.
+- Infrastructure security controls.
+- Technical monitoring.
+- Security logging.
+- Backup and recovery measures where configured.
+- Employee access restrictions.
+- Appropriate vendor and service-provider controls.
 
-Write to {{grievanceEmail}} ({{grievanceName}}, {{grievanceRole}}) from the email address of the Google account you verified with, or from a contact number or email you gave us, or tell us your activation key’s short name, so that we can find your install. If you are not satisfied with our answer to a grievance, you may complain to the Data Protection Board of India.
+No electronic transmission or storage system can be guaranteed to be completely secure.
 
-When we erase your install’s facts or your store’s sales at your request, the app is told to stop sending them, and it sends nothing more until you agree again on the app’s notice screen, or turn sales on again.
+Merchants and users are responsible for maintaining the confidentiality of their login credentials, licence keys, devices and authorised access.
 
-## 13. Children
+## 14. User Rights and Privacy Choices
 
-EatInsta POS IQ is a business tool for store owners and staff. It is not meant for anyone under 18, and we do not knowingly collect children’s data.
+Subject to applicable laws, users may have rights relating to their personal information, including:
 
-## 14. Changes to this policy
+- The right to request information about personal data processing.
+- The right to request correction of inaccurate information.
+- The right to request completion of incomplete information.
+- The right to request erasure of personal information.
+- The right to withdraw consent where processing is based on consent.
+- The right to raise privacy-related complaints.
+- The right to nominate another individual where provided under applicable law.
 
-When we change this policy, we change its version and date, and the app shows the new notice. If a change means we collect or use your data in a new way, we ask for your consent again first.
+To exercise these rights, users can contact:
 
-## 15. Language
+**Email:** tech@callvcal.com
 
-This policy is in English. You may ask for it in {{languages}}, or another of the languages of the Eighth Schedule to the Constitution of India.
+We may request reasonable information to verify the identity and authority of the person submitting a request.
+
+Some information may need to be retained to meet legal obligations, resolve disputes, prevent fraud or maintain transaction records.
+
+Withdrawal of consent will not affect processing lawfully undertaken before withdrawal.
+
+## 15. Account Deletion
+
+Users may request the deletion of their EatInsta accounts by contacting our support team.
+
+**Account deletion email:** tech@callvcal.com
+
+Where account deletion is available within the application, users may also use the relevant account deletion functionality.
+
+Upon receiving a valid request, we will take appropriate steps to:
+
+- Verify the account holder.
+- Deactivate or delete the account as applicable.
+- Delete associated personal information where legally permissible.
+- Remove or anonymise information that is no longer required.
+- Retain information that must legally be preserved.
+
+Account deletion may affect access to order history, loyalty information, subscriptions and associated services.
+
+For merchant accounts, deletion may also require handling outlet records, staff accounts and business data according to applicable service agreements and legal retention requirements.
+
+## 16. Children's Privacy
+
+EatInsta services are generally intended for individuals who are legally capable of using the relevant services.
+
+We do not knowingly seek to collect children's personal information in violation of applicable laws.
+
+Where services involve children or individuals below the applicable age threshold, we will follow the consent and other requirements imposed by applicable law, including verifiable parental consent where required.
+
+If we become aware that personal information has been collected unlawfully from a child, we will take appropriate corrective steps.
+
+## 17. Third-Party Websites and Services
+
+EatInsta may contain links to third-party websites, payment gateways, delivery services, merchant websites and other external platforms.
+
+These services operate independently and may have their own privacy policies.
+
+Callvcal Technology Private Limited is not responsible for the privacy practices of independent third-party platforms.
+
+Users should review the relevant privacy policies before sharing personal information with those services.
+
+## 18. International Data Processing
+
+Depending on the technology providers, infrastructure locations and services used, information may be processed or stored in locations outside the state or country where it was collected.
+
+Where international transfers occur, we will take steps required under applicable Indian laws and other applicable privacy regulations.
+
+## 19. Data Breach and Security Incidents
+
+If we identify a personal data breach affecting information under our control, we will investigate the incident and take reasonable measures to contain, mitigate and remediate it.
+
+We will provide notifications to affected individuals and relevant authorities where required under applicable laws and regulations.
+
+## 20. Advertising and Promotional Communications
+
+We may send users service-related communications, including:
+
+- Account verification messages.
+- Order updates.
+- Payment notifications.
+- Security alerts.
+- Important policy updates.
+- Subscription information.
+
+We may also send promotional communications relating to products, offers, services and advertisements.
+
+Where required, promotional communications will be based on appropriate consent or other lawful grounds.
+
+Users can opt out of promotional communications through available unsubscribe options or by contacting our support team.
+
+Opting out of promotional communications will not prevent us from sending essential service or transaction-related notifications.
+
+## 21. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time to reflect:
+
+- New products and services.
+- Changes in technology.
+- New data processing activities.
+- Changes in applicable laws.
+- Changes in third-party service providers.
+- Improvements to our privacy practices.
+
+Updated versions will be published on:
+
+https://eatinsta.com/privacy-policy
+
+The revised effective date will be displayed at the beginning of the policy.
+
+Where required by law, we will provide additional notice or obtain fresh consent.
+
+## 22. Grievance Redressal and Privacy Contact
+
+For privacy-related questions, complaints, data access requests, correction requests, deletion requests or other concerns, please contact our privacy and grievance team.
+
+- **Company:** Callvcal Technology Private Limited
+- **Privacy and Grievance Contact:** Privacy & Grievance Officer
+- **Email:** tech@callvcal.com
+- **Website:** https://eatinsta.com
+- **Head Office:** Hosa Road, Bengaluru, Karnataka, India.
+- **Registered Office:** Guntur, Andhra Pradesh, India.
+
+We will acknowledge and address complaints within the timelines prescribed under applicable laws.
+
+## 23. Company Information
+
+EatInsta is a product ecosystem operated by:
+
+- Callvcal Technology Private Limited
+- Registered in India.
+- **Website:** https://eatinsta.com
+- **Email:** tech@callvcal.com
+- **Head Office:** Hosa Road, Bengaluru, Karnataka, India.
+- **Registered Office:** Guntur, Andhra Pradesh, India.
+
+All EatInsta products, applications, platforms and associated services are operated subject to applicable terms, conditions and privacy requirements.

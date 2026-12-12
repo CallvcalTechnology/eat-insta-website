@@ -43,7 +43,7 @@ The app works out taxes and charges from the tax rates, HSN or SAC codes, GSTIN,
 
 ## 6. Eatinsta Insights and the sales upload
 
-Sending your sales to Eatinsta is optional. It starts only after you verify with Google, and only while you leave it on; what is sent, and what never is, is set out in our [privacy policy](/privacy/).
+Sending your sales to Eatinsta is optional. It starts only after you verify with Google, and only while you leave it on; how we handle it is set out in our [privacy policy](/privacy/).
 
 - Eatinsta Insights shows the sales your phone has sent, up to the time it shows. It can be behind your phone, for example while the phone has no internet.
 - **Your phone’s records are your store’s record.** Eatinsta Insights is a view of a copy, for your convenience.

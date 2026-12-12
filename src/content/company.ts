@@ -21,21 +21,22 @@ const fact = (value: string, confirmed: boolean, note: string): CompanyFact => (
 
 export const COMPANY = {
   // Who we are
-  legalName: fact('[LEGAL ENTITY NAME]', false, 'The registered company that owns Eatinsta, exactly as registered.'),
-  registeredAddress: fact('[REGISTERED ADDRESS]', false, 'The registered office address, in one line.'),
+  legalName: fact('Callvcal Technology Private Limited', true, 'The registered company that owns Eatinsta, exactly as registered.'),
+  registeredAddress: fact('Guntur, Andhra Pradesh, India', true, 'The registered office address, in one line.'),
+  headOffice: fact('Hosa Road, Bengaluru, Karnataka, India', true, 'Where the company works from, as the privacy policy gives it.'),
   registration: fact('[CIN OR REGISTRATION NUMBER]', false, 'CIN for a company, LLPIN for an LLP, or the registration number.'),
   gstin: fact('[GSTIN]', false, 'The company’s GSTIN, shown on the contact page. Write "Not registered" if there is none.'),
 
   // How to reach us
-  contactEmail: fact('[CONTACT EMAIL]', false, 'The address owners write to for support and privacy requests.'),
+  contactEmail: fact('tech@callvcal.com', true, 'The address owners write to for support and privacy requests.'),
   phone: fact('[PHONE NUMBER]', false, 'A phone number with +91, for the contact page.'),
   whatsapp: fact('[WHATSAPP NUMBER]', false, 'The WhatsApp number with + and the country code, e.g. +91 98xxx xxxxx.'),
   supportHours: fact('10 am to 7 pm, Monday to Saturday', false, 'When someone answers WhatsApp and the phone.'),
 
   // Grievance officer (DPDP Act 2023; IT Act 2000 s.43A and the SPDI Rules 2011)
   grievanceName: fact('[NAME]', false, 'The person who answers privacy questions and grievances.'),
-  grievanceRole: fact('[ROLE]', false, 'Their role, e.g. Grievance Officer.'),
-  grievanceEmail: fact('[GRIEVANCE EMAIL]', false, 'Their email. It may be the same as the contact email.'),
+  grievanceRole: fact('Privacy & Grievance Officer', true, 'Their role, e.g. Grievance Officer.'),
+  grievanceEmail: fact('tech@callvcal.com', true, 'Their email. It may be the same as the contact email.'),
   grievanceReplyDays: fact('30', false, 'Days within which we answer a grievance. The SPDI Rules ask for one month at most.'),
 
   // Where data lives
@@ -74,7 +75,8 @@ export type FactName = keyof typeof COMPANY;
 
 /** Each legal text must also be signed off as a whole, not only its values. */
 export const LEGAL_REVIEW = {
-  privacy: false,
+  // The owner's own text, published 2026-12-12.
+  privacy: true,
   terms: false,
   refunds: false,
   deleteAccount: false,

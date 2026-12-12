@@ -40,7 +40,7 @@ describe('legal texts', () => {
   });
 
   it('marks an unsettled fact for the renderer and escapes its brackets', () => {
-    expect(fillFacts('By {{legalName}}.')).toBe('By [\\[LEGAL ENTITY NAME\\]](tbc:legalName).');
+    expect(fillFacts('GSTIN {{gstin}}.')).toBe('GSTIN [\\[GSTIN\\]](tbc:gstin).');
   });
 
   it('reads the contents list from ## headings only', () => {
@@ -49,7 +49,9 @@ describe('legal texts', () => {
 
   it('keeps the privacy policy on the version of the in-app notice', () => {
     expect(LEGAL_DOCS.privacy.version).toBe('2026-12-07');
-    expect(loadLegal('privacy').markdown).toContain('This is version 2026-12-07.');
+    // The owner's text dates itself 7 December 2026, the day of that version.
+    expect(LEGAL_DOCS.privacy.effectiveFrom).toBe('7 December 2026');
+    expect(loadLegal('privacy').markdown).toContain('**Last updated:** 7 December 2026');
   });
 
   it('every internal link in the texts goes to a page that exists', () => {

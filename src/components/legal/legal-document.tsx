@@ -36,9 +36,7 @@ export function LegalDocument({ docKey }: { docKey: LegalKey }) {
           </div>
           <div>
             <dt>Effective from</dt>
-            <dd>
-              <Fact name="effectiveDate" />
-            </dd>
+            <dd>{meta.effectiveFrom ?? <Fact name="effectiveDate" />}</dd>
           </div>
         </dl>
         {isDraft && (

@@ -12,6 +12,8 @@ export interface LegalDocMeta {
   /** The page's search and share description. */
   description: string;
   version: string;
+  /** The date the text itself gives as its effective date; otherwise the shared `effectiveDate` fact is shown. */
+  effectiveFrom?: string;
   /** A few plain lines read before the full text. */
   summary: string[];
 }
@@ -22,15 +24,15 @@ export const LEGAL_DOCS: Record<LegalKey, LegalDocMeta> = {
     path: '/privacy/',
     title: 'Privacy policy',
     description:
-      'What the EatInsta POS IQ app sends to Eatinsta, what never leaves your store, and how to stop sending or have Eatinsta’s copy erased.',
+      'How Callvcal Technology Private Limited collects, uses, shares and protects information across EatInsta’s apps, websites and services, and the choices and rights you have.',
     // Must match the version of the in-app notice owners agree to (privacy_notice.dart).
     version: '2026-12-07',
+    effectiveFrom: '7 December 2026',
     summary: [
-      'Your customers’ names, phone numbers and addresses are never sent to Eatinsta.',
-      'The app sends a few facts about each install, which you can switch off.',
-      'Your sales are sent only after you verify with Google, and only while you leave sending on.',
-      'You can stop either at any time and have Eatinsta erase its copy. Billing keeps working, and the bills on your phone are never touched.',
-      'We do not sell your data or use it for advertising.',
+      'This policy covers every EatInsta service run by Callvcal Technology Private Limited: the POS apps, ECOM, the User App, delivery, Ads and our websites.',
+      'EatInsta POS IQ works offline. Business information goes to our servers only when the merchant turns on online synchronisation.',
+      'We do not sell personal information as a standalone data product.',
+      'To use your rights, or to delete your account, write to tech@callvcal.com.',
     ],
   },
   terms: {
@@ -93,7 +95,7 @@ export function loadLegal(key: LegalKey): { markdown: string; headings: string[]
 
 /** What still keeps one legal text from being final: its own review, and each unsettled fact it uses. */
 export function draftStateOf(key: LegalKey): { reviewed: boolean; pendingFacts: FactName[] } {
-  const used = new Set<FactName>(['effectiveDate']);
+  const used = new Set<FactName>(LEGAL_DOCS[key].effectiveFrom ? [] : ['effectiveDate']);
   for (const m of readLegalSource(key).matchAll(/\{\{\s*([a-zA-Z]+)\s*\}\}/g)) used.add(m[1] as FactName);
   return { reviewed: LEGAL_REVIEW[key], pendingFacts: [...used].filter((n) => factFor(n).pending) };
 }
