@@ -12,7 +12,7 @@ Our ecosystem includes:
 
 - **EatInsta POS IQ** – Offline-first restaurant and retail point-of-sale software.
 - **EatInsta POS** – Restaurant billing, inventory and business management application.
-- **EatInsta ECOM** – E-commerce solutions for electronics, garments and other retail categories.
+- **EatInsta IQ Pos** – E-commerce solutions for electronics, garments and other retail categories.
 - **EatInsta User App** – Consumer application for discovering and purchasing products and services.
 - **EatInsta Delivery Network** – Delivery services facilitated through independent third-party delivery partners.
 - **EatInsta Ads** – Advertising and promotional services for businesses.
@@ -32,7 +32,7 @@ This policy applies to all individuals and organisations interacting with the Ea
 - Restaurant and retail business owners.
 - Employees, managers, cashiers and authorised business staff.
 - Users of EatInsta POS IQ and other POS applications.
-- Merchants selling products through EatInsta ECOM.
+- Merchants selling products through EatInsta IQ Pos.
 - Third-party delivery partners interacting with EatInsta orders.
 - Visitors to eatinsta.com and associated websites.
 - Advertisers and businesses using EatInsta Ads.
@@ -200,9 +200,9 @@ Information processed may include:
 
 For offline-first POS IQ, the storage and synchronisation arrangements described in Section 4 apply.
 
-### 5.3 EatInsta ECOM
+### 5.3 EatInsta IQ Pos
 
-EatInsta ECOM supports businesses selling electronics, garments and other retail products.
+EatInsta IQ Pos supports businesses selling electronics, garments and other retail products.
 
 We may process:
 
