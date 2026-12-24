@@ -28,15 +28,17 @@ const FEATURES: { term: string; detail: string }[] = [
 ];
 
 const STAYS = [
-  'Your customers’ names, phone numbers, addresses and dues',
-  'Notes typed on orders and bills',
-  'Your staff’s phone numbers, PINs and passwords',
-  'Your stock, kitchen tickets and backups',
-  'Your store’s address, FSSAI number and UPI ID',
+  'Your customers’ birthdays, and your notes about them',
+  'Your suppliers’ bank details',
+  'The log of what your staff do',
+  'Every movement of your stock',
 ];
 
-const SENT_CHECK_IN = 'Your store’s name, a contact number if you give one, the app version, the phone model, and counts such as how many bills (numbers only).';
+const SENT_CHECK_IN =
+  'Your store’s name, type, address and contact details, its GSTIN and FSSAI number, the app version, details of the phone, and counts such as how many bills (numbers only).';
 const SENT_SALES = 'Bills with their items, taxes and totals; payments by method; voids and refunds with their reasons; your menu with prices; staff names and roles; your store’s city and GSTIN.';
+const SENT_DAILY =
+  'Your menu, stock, suppliers, settings, bills and orders; your customers’ names, mobile numbers, addresses and dues; your staff’s names, mobile numbers and roles, with their PINs and passwords locked. It brings your shop back if the phone is lost.';
 
 export default function HomePage() {
   return (
@@ -48,7 +50,7 @@ export default function HomePage() {
           </h1>
           <p className={styles.lead}>
             EatInsta POS IQ runs your store’s counter on an Android phone. Bills, KOTs and printing keep going with no
-            internet, and your customers’ details are never sent to us.
+            internet. Your customers’ details come to us only if you ask us to keep a copy of your shop.
           </p>
           <div className={styles.actions}>
             <EmailButton />
@@ -88,7 +90,9 @@ export default function HomePage() {
         <div className={styles.ledger}>
           <div className={styles.sheetYours}>
             <h3>Stays with you</h3>
-            <p className={styles.sheetNote}>Never sent to Eatinsta.</p>
+            <p className={styles.sheetNote}>
+              Never sent to Eatinsta, except inside a locked cloud backup if your store has one.
+            </p>
             <ul>
               {STAYS.map((s) => (
                 <li key={s}>{s}</li>
@@ -99,18 +103,22 @@ export default function HomePage() {
             <h3>Eatinsta’s copy</h3>
             <dl>
               <div>
-                <dt>A few facts about your install, which you can switch off</dt>
+                <dt>A few facts about your store and your phone, which you can switch off</dt>
                 <dd>{SENT_CHECK_IN}</dd>
               </div>
               <div>
                 <dt>Your sales, only after you verify with Google and while sending is on</dt>
                 <dd>{SENT_SALES}</dd>
               </div>
+              <div>
+                <dt>A daily copy of your shop, only after you say yes to it in the app</dt>
+                <dd>{SENT_DAILY}</dd>
+              </div>
             </dl>
           </div>
         </div>
         <p className={styles.ledgerAfter}>
-          Stop either at any time in the app, and have Eatinsta erase its copy. Billing keeps working, and the bills on
+          Stop any of these at any time in the app, and have Eatinsta erase its copy. Billing keeps working, and the bills on
           your phone are never touched. We do not sell your data or use it for advertising.
         </p>
         <p className={styles.links}>
