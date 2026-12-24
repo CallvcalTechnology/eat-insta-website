@@ -23,13 +23,13 @@ Your staff use the app under your account, with the PINs or passwords you give t
 - You sign in to Eatinsta with your Google account; it is the only way in. Keep that account secure.
 - **One activation key is for one store.** You may not share, sell or publish your key, or use one key to run several stores.
 - If a key is used against these terms, we may withdraw it. Withdrawing a key stops the parts of Eatinsta that use the internet; billing on your phone keeps working, and your bills stay on it.
-- After a reinstall, the same account gets back the same key. It does not bring back your menu and bills: only a backup does (section 4).
+- After a reinstall, the same account gets back the same key. It does not bring back your menu and bills: only a backup or the daily copy does (section 4).
 
 ## 4. Your store’s records are on your phone
 
-The app keeps your store’s data (menu, bills, customers, staff, stock, settings) in an encrypted database **on your phone**, not on our servers. That is what lets it work without the internet, and it means:
+The app keeps your store’s data (menu, bills, customers, staff, stock, settings) in an encrypted database **on your phone**. That is what lets it work without the internet. We hold a copy only if your store has cloud backup, or if you said yes in the app to a daily copy of your shop. This means:
 
-- **You are responsible for your phone and for your backups.** The app saves a locked copy on the phone every day, and lets you export a passphrase-locked backup to wherever you choose. If the phone is lost or reset and you have no exported backup, we cannot bring back your data, because we never held it.
+- **You are responsible for your phone and for your backups.** The app saves a locked copy on the phone every day, and lets you export a passphrase-locked backup to wherever you choose. If the phone is lost or reset, we can give back only what such a copy holds. Without one, and without an exported backup, we cannot bring back your data.
 - You are responsible for your printers, your Wi-Fi and the phones your staff use.
 - Your customers’ details are yours to look after. You decide what you record about them, and you must do so lawfully.
 

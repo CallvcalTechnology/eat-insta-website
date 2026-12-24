@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: '%s | Eatinsta',
   },
   description:
-    'EatInsta POS IQ is a billing app for restaurants, cafés and shops in India. Bills, KOTs and printing keep going with no internet, and your customers’ details are never sent to Eatinsta.',
+    'EatInsta POS IQ is a billing app for restaurants, cafés and shops in India. Bills, KOTs and printing keep going with no internet, and your customers’ details reach Eatinsta only if you ask it to keep a copy of your shop.',
   applicationName: 'Eatinsta',
   openGraph: {
     type: 'website',

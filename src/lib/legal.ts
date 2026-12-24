@@ -40,7 +40,7 @@ export const LEGAL_DOCS: Record<LegalKey, LegalDocMeta> = {
     path: '/terms/',
     title: 'Terms of service',
     description: 'The agreement between your store and Eatinsta for the EatInsta POS IQ app, Eatinsta Insights and Eatinsta plans.',
-    version: '2026-12-12',
+    version: '2026-12-24',
     summary: [
       'Eatinsta is for businesses: you use it to run your store.',
       'One activation key is for one store. Keep it safe and do not share it.',
@@ -67,7 +67,7 @@ export const LEGAL_DOCS: Record<LegalKey, LegalDocMeta> = {
     title: 'Delete your account or data',
     description:
       'How to stop sending data to Eatinsta, have Eatinsta erase its copy of your sales, or delete your Eatinsta account.',
-    version: '2026-12-12',
+    version: '2026-12-24',
     summary: [
       'You can stop sending and erase Eatinsta’s copy of your sales yourself, in the app.',
       'To delete your whole Eatinsta account, write to us from the Google account you use with Eatinsta.',
